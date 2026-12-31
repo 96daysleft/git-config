@@ -86,6 +86,7 @@
 	pu = push -u                                                                                    # push and set upstream
 	push-all = "!f(){ git add -A; git commit -m 'Updated all the things'; git push; }; f"            # stage, commit, and push everything
 	pushfwl = push --force-with-lease                                                               # force-push, but abort if remote moved
+	pt = push origin --tags                                                                         # push all tags to origin
 	ra = rebase --abort                                                                             # abort an in-progress rebase
 	rc = rebase --continue                                                                          # continue an in-progress rebase
 	reword = commit --amend                                                                         # edit last commit's message

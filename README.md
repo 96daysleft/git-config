@@ -65,6 +65,7 @@ git config --global user.email "you@example.com"
 | `pu` | `push -u` | Push and set upstream |
 | `push-all` | `add -A && commit -m 'Updated all the things' && push` | Stage, commit, and push everything |
 | `pushfwl` | `push --force-with-lease` | Force-push, but abort if remote moved |
+| `pt` | `push origin --tags` | Push all tags to origin |
 | `ra` | `rebase --abort` | Abort an in-progress rebase |
 | `rc` | `rebase --continue` | Continue an in-progress rebase |
 | `reword` | `commit --amend` | Edit last commit's message |
